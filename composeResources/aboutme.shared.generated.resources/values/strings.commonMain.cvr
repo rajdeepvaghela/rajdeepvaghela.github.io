@@ -27,9 +27,9 @@ string|footer_made_with_cmp|TWFkZSB1c2luZyBDb21wb3NlIE11bHRpcGxhdGZvcm0=
 string|hi_i_am|SGkgSSBhbQ==
 string|label_email|RS1tYWls
 string|label_github|R2l0SHVi
+string|label_klibs|a2xpYnMuaW8=
 string|label_linkedin|TGlua2VkSW4=
 string|label_link|TGluaw==
-string|label_play_store|UGxheSBTdG9yZQ==
 string|label_scroll_top|U2Nyb2xsIHRvIHRvcA==
 string|label_show_less|U2hvdyBMZXNz
 string|label_show_more|U2hvdyBNb3Jl
@@ -39,8 +39,9 @@ string|msg_already_looking|WW91IGFyZSBhbHJlYWR5IGxvb2tpbmcgYXQgaXQgIQ==
 string|name_first|UmFqZGVlcA==
 string|name_last|VmFnaGVsYQ==
 string|nav_about_me|QWJvdXQgTWU=
+string|nav_career|Q2FyZWVy
 string|nav_hi|SGk=
-string|nav_projects|UHJvamVjdHM=
+string|nav_personal_work|UGVyc29uYWwgV29yaw==
 string|placeholder_name|ZS5nLiBKb2huIERvZQ==
 string|proj_about_me_desc|UG9ydGZvbGlvIHdlYnNpdGUgYnVpbHQgd2l0aCBKZXRwYWNrIENvbXBvc2UgTXVsdGlwbGF0Zm9ybS4=
 string|proj_about_me_title|QWJvdXQgTWU=
@@ -77,7 +78,6 @@ string|proj_wedding_inv_title|V2VkZGluZyBJbnZpdGF0aW9u
 string|section_education|RWR1Y2F0aW9u
 string|section_experience|RXhwZXJpZW5jZQ==
 string|stop|U3RvcA==
-string|tag_1_9_L_downloads|MS45TCsgRG93bmxvYWRz
 string|tag_android|QW5kcm9pZA==
 string|tag_cmp|Q29tcG9zZSBNdWx0aXBsYXRmb3Jt
 string|tag_compose|SmV0cGFjayBDb21wb3Nl
@@ -96,7 +96,6 @@ string|tag_motion|TW90aW9uTGF5b3V0
 string|tag_on_play_store|T24gUGxheVN0b3Jl
 string|tag_open_source|T3BlbiBTb3VyY2U=
 string|tag_os_library|T3BlbiBTb3VyY2UgTGlicmFyeQ==
-string|tag_personal_project|UGVyc29uYWwgUHJvamVjdA==
 string|tag_sharedpref|U2hhcmVkIFByZWZlcmVuY2U=
 string|tag_wearos|V2Vhck9T
 string|tag_web|V2Vi
